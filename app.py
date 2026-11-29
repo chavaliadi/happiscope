@@ -18,5 +18,5 @@ PAGES = {
 
 st.sidebar.title("HappiScope")
 choice = st.sidebar.radio("Go to", list(PAGES), key="nav_page")
-st.sidebar.caption("Science of Happiness midsem project")
+st.sidebar.caption("Independent Study of Science of Happiness Project")
 PAGES[choice]()
